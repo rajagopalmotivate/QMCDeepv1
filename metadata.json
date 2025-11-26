@@ -1,0 +1,5 @@
+{
+  "name": "Copy of QMC DeepMind Neural Functional Quantum Science Computation Online tool",
+  "description": "Compute and visualize molecular energy using PyScF and DM21 principles. Generates simulation scripts and provides AI-estimated potential energy surfaces.",
+  "requestFramePermissions": []
+}
